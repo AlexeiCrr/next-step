@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NEXT STEP | Antrenamente personalizate de alergare, hibrid și de forță</title>
+<meta name="description" content="Programe personalizate de alergare, antrenament hibrid, fitness și antrenament de forță cu Comerzan Cristian. Fă următorul pas spre progres real." />
+<meta name="theme-color" content="#ff3b16" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ro_RO" />
+<meta property="og:title" content="NEXT STEP | Alergare, antrenament hibrid și antrenament de forță" />
+<meta property="og:description" content="Programe personalizate de alergare, antrenament hibrid, fitness și pregătire fizică cu Comerzan Cristian." />
+<link rel="icon" href="{{img:logo-white.png}}" />
+<script>
+/* Hide the page for a moment if a non-Romanian language will be applied, to avoid a flash of Romanian text. */
+(function(){try{
+  var q=(location.search.match(/[?&]lang=(ro|en|ru)\b/)||[])[1];
+  var s=null;try{s=localStorage.getItem("ns-lang");}catch(e){}
+  var n=(navigator.language||"").slice(0,2).toLowerCase();
+  var l=q||s||(n==="ru"||n==="en"?n:"ro");
+  if(l!=="ro"){var d=document.documentElement;d.lang=l;d.classList.add("i18n-wait");setTimeout(function(){d.classList.remove("i18n-wait");},1500);}
+}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --brand:#ff3b16; --brand-600:#ea2f0c; --brand-50:#fff2ee; --brand-100:#ffe1d6;
+    --ink:#111111; --ink-soft:#3a3a3a; --ink-muted:#6b7280;
+    --surface:#ffffff; --surface-muted:#f6f6f7; --line:#ececee;
+    --shadow:0 10px 30px -12px rgba(17,17,17,.12);
+    --shadow-hover:0 20px 45px -15px rgba(255,59,22,.28);
+    --font:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:6rem}
+  body{font-family:var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  ::selection{background:var(--brand);color:#fff}
+  h1,h2,h3,h4{line-height:1.1;letter-spacing:-.01em}
+  .container{width:100%;max-width:72rem;margin:0 auto;padding:0 1.25rem}
+  @media(min-width:640px){.container{padding:0 2rem}}
+  section{scroll-margin-top:6rem}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;font-weight:600;cursor:pointer;border:1px solid transparent;transition:all .2s;font-size:.95rem;padding:.85rem 1.6rem;white-space:nowrap}
+  .btn svg{width:1.05em;height:1.05em}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 25px -8px rgba(255,59,22,.6)}
+  .btn-primary:hover{background:var(--brand-600);transform:translateY(-2px)}
+  .btn-secondary{background:#fff;color:var(--brand);border-color:rgba(255,59,22,.4)}
+  .btn-secondary:hover{border-color:var(--brand);background:var(--brand-50);transform:translateY(-2px)}
+  .btn-ghost{color:var(--ink);padding-left:0;padding-right:0}
+  .btn-ghost:hover{color:var(--brand)}
+  .btn-sm{padding:.6rem 1.1rem;font-size:.85rem}
+  .btn-block{width:100%}
+
+  /* Icons */
+  .ico{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .ico-fill{fill:currentColor;stroke:none}
+
+  /* Header */
+  header{position:fixed;inset:0 0 auto 0;z-index:50;padding:.85rem 0;transition:padding .3s}
+  header.scrolled{padding:.5rem 0}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:1rem;padding:.6rem 1rem;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:box-shadow .3s}
+  @media(min-width:640px){.bar{padding:.6rem 1.5rem}}
+  header.scrolled .bar{box-shadow:var(--shadow)}
+  .logo{display:inline-flex;align-items:center;gap:.7rem}
+  .logo-badge{width:44px;height:44px;border-radius:12px;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;transition:transform .3s}
+  .logo-badge.dark{background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+  .logo:hover .logo-badge{transform:scale(1.05)}
+  .logo-badge img{width:44px;height:44px;object-fit:contain;transform:scale(1.35)}
+  .logo-word{font-size:1.25rem;font-weight:800;text-transform:uppercase;letter-spacing:-.02em;color:#000}
+  nav.desktop{display:none}
+  @media(min-width:1024px){nav.desktop{display:block}}
+  nav.desktop ul{display:flex;align-items:center;gap:1.75rem;list-style:none}
+  nav.desktop a{position:relative;font-size:.9rem;font-weight:600;color:var(--ink-soft);padding:.25rem 0;transition:color .2s}
+  nav.desktop a:hover{color:var(--brand)}
+  nav.desktop a .u{position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--brand);border-radius:2px;transition:width .3s}
+  nav.desktop a.active{color:var(--brand)}
+  nav.desktop a.active .u{width:100%}
+  .header-cta{display:none}
+  @media(min-width:1024px){.header-cta{display:inline-flex}}
+  .i18n-wait body{visibility:hidden}
+  .bar-end{display:flex;align-items:center;gap:.75rem}
+  .lang{display:inline-flex;gap:2px;padding:3px;background:var(--surface-muted);border:1px solid var(--line);border-radius:999px}
+  .lang button{font:inherit;font-size:.75rem;font-weight:700;letter-spacing:.04em;color:var(--ink-muted);background:none;border:0;border-radius:999px;padding:.35rem .6rem;min-width:2.4rem;cursor:pointer;transition:background .2s,color .2s}
+  .lang button:hover{color:var(--brand)}
+  .lang button[aria-pressed="true"]{background:#fff;color:var(--brand);box-shadow:0 1px 3px rgba(0,0,0,.08),inset 0 0 0 1px rgba(255,59,22,.35)}
+  .lang button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .bar .lang{display:none}
+  @media(min-width:480px){.bar .lang{display:inline-flex}}
+  .drawer .lang{align-self:flex-start;margin:0 0 1rem 1rem}
+  .drawer .lang button{font-size:.85rem;padding:.5rem .8rem}
+  @media(min-width:480px){.drawer .lang{display:none}}
+  @media(min-width:1024px) and (max-width:1179px){nav.desktop ul{gap:1.25rem}}
+  .burger{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background:none;border:none;color:var(--ink);cursor:pointer}
+  .burger:hover{background:var(--surface-muted)}
+  @media(min-width:1024px){.burger{display:none}}
+
+  /* Mobile drawer */
+  .drawer-wrap{position:fixed;inset:0;z-index:40;visibility:hidden}
+  .drawer-wrap.open{visibility:visible}
+  .backdrop{position:absolute;inset:0;background:rgba(17,17,17,.4);backdrop-filter:blur(2px);opacity:0;transition:opacity .3s}
+  .drawer-wrap.open .backdrop{opacity:1}
+  .drawer{position:absolute;top:0;right:0;height:100%;width:82%;max-width:22rem;background:#fff;box-shadow:-10px 0 40px rgba(0,0,0,.2);padding:6rem 1.5rem 1.5rem;display:flex;flex-direction:column;gap:.25rem;transform:translateX(100%);transition:transform .3s}
+  .drawer-wrap.open .drawer{transform:translateX(0)}
+  .drawer a{padding:.75rem 1rem;border-radius:.75rem;font-size:1.05rem;font-weight:600;color:var(--ink-soft)}
+  .drawer a:hover{background:var(--surface-muted)}
+  .drawer a.active{background:var(--brand-50);color:var(--brand)}
+
+  /* Generic section header */
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--brand)}
+  .sec-head{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .sec-head.left{align-items:flex-start;text-align:left}
+  .sec-head h2{font-size:clamp(1.9rem,4vw,2.5rem);font-weight:800;margin-top:.6rem;color:var(--ink)}
+  .rule{height:4px;width:3.5rem;border-radius:999px;background:var(--brand);margin-top:1rem}
+  .sec-head p{margin-top:1.1rem;max-width:42rem;color:var(--ink-muted);font-size:1.05rem}
+  .accent{color:var(--brand)}
+
+  /* Speed lines */
+  .speed{position:absolute;pointer-events:none;overflow:visible}
+  .speed line{stroke-linecap:round}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(to bottom,var(--surface-muted),#fff);padding-top:7.5rem}
+  .hero-grid{position:relative;display:grid;gap:2.5rem;align-items:center;padding-bottom:4rem}
+  @media(min-width:1024px){.hero-grid{grid-template-columns:1fr 1fr;padding-bottom:6rem}}
+  .hero h1{font-size:clamp(2.4rem,6vw,3.75rem);font-weight:800;color:var(--ink)}
+  .hero h1 .nowrap{white-space:nowrap}
+  .hide-sm{display:none}
+  @media(min-width:640px){.hide-sm{display:inline}}
+  .hero-lead{margin-top:1.5rem;max-width:34rem;font-size:1.15rem;color:var(--ink-muted)}
+  .hero-actions{margin-top:2rem;display:flex;flex-direction:column;gap:.75rem}
+  @media(min-width:640px){.hero-actions{flex-direction:row}}
+  .portrait-wrap{position:relative;width:100%;max-width:28rem;margin:0 auto}
+  @media(min-width:1024px){.portrait-wrap{max-width:none}}
+  .portrait-glow{position:absolute;left:1.5rem;right:1.5rem;bottom:0;top:2.5rem;border-radius:2rem;background:linear-gradient(to top right,var(--brand-50),transparent)}
+  .portrait{position:relative;border-radius:2rem;overflow:hidden;box-shadow:var(--shadow)}
+  .portrait img{width:100%;height:auto}
+  /* hero photo: container follows the photo's own aspect ratio, nothing is cropped */
+  .hero-media{max-width:24rem;padding-bottom:1.75rem}
+  @media(min-width:640px){.hero-media{max-width:27rem}}
+  @media(min-width:1024px){.hero-media{max-width:27rem}}
+  .hero-media .portrait{background:#fff;box-shadow:0 10px 30px -16px rgba(17,17,17,.18)}
+  .badge-float{position:absolute;bottom:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.7rem;background:#fff;border:1px solid var(--line);border-radius:1rem;padding:.7rem 1.2rem;box-shadow:var(--shadow);white-space:nowrap}
+  .badge-float .dot{width:.55rem;height:.55rem;border-radius:999px;background:var(--brand);flex:none}
+  .badge-float b{display:block;font-size:1rem;font-weight:800;color:var(--ink);line-height:1.2}
+  .badge-float small{display:block;font-size:.75rem;font-weight:600;color:var(--brand);line-height:1.3;letter-spacing:.02em}
+
+  /* generic card grid utilities */
+  .grid{display:grid;gap:1.5rem}
+  .grid>*{min-width:0}
+  .g3{grid-template-columns:1fr}
+  @media(min-width:768px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .g2{grid-template-columns:1fr}
+  @media(min-width:768px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .g4{grid-template-columns:1fr}
+  @media(min-width:640px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(min-width:1024px){.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  /* programs: 1 col → 2 cols (3rd centred) → 3 cols only when there is real room */
+  .g-prog{grid-template-columns:1fr}
+  @media(min-width:640px){
+    .g-prog{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .g-prog>:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .75rem)}
+  }
+  @media(min-width:1100px){
+    .g-prog{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .g-prog>:last-child:nth-child(odd){grid-column:auto;justify-self:stretch;width:auto}
+  }
+  /* results: 2 × 2 */
+  .g-res{grid-template-columns:1fr}
+  @media(min-width:700px){.g-res{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+  .pad{padding:5rem 0}
+  @media(min-width:640px){.pad{padding:7rem 0}}
+  .bg-muted{background:var(--surface-muted)}
+
+  .icon-tile{display:inline-flex;align-items:center;justify-content:center;width:3.5rem;height:3.5rem;border-radius:1rem;background:var(--brand-50);color:var(--brand)}
+  .icon-tile.sm{width:3rem;height:3rem;border-radius:.9rem}
+
+  /* Program cards */
+  .prog{position:relative;display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:1.5rem;padding:1.75rem;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+  .prog:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .prog.featured{border-color:var(--brand)}
+  .prog .rec{position:absolute;top:-.75rem;left:50%;transform:translateX(-50%);background:var(--brand);color:#fff;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border-radius:999px;padding:.25rem 1rem}
+  .prog h3{margin-top:1.25rem;font-size:1.5rem;font-weight:800;text-transform:uppercase}
+  .prog>p{margin-top:.5rem;font-size:.9rem;color:var(--ink-muted)}
+  .feat{margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--line);list-style:none;display:flex;flex-direction:column;gap:.75rem}
+  .feat li{display:flex;align-items:flex-start;gap:.75rem;font-size:.9rem;color:var(--ink-soft)}
+  .feat li .ico{width:18px;height:18px;color:var(--brand);margin-top:1px}
+  .prog .btn{white-space:normal;text-align:center}
+  .price-box{margin-top:auto;padding-top:1.5rem}
+  .dur-sel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.25rem;padding:.25rem;background:var(--surface-muted);border:1px solid var(--line);border-radius:999px}
+  .dur-sel button{font:inherit;font-size:.8rem;font-weight:600;line-height:1.15;color:var(--ink-soft);background:none;border:0;border-radius:999px;min-height:2.5rem;padding:.45rem .3rem;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s}
+  .dur-sel button:hover{color:var(--brand)}
+  .dur-sel button[aria-checked="true"]{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--brand),0 2px 6px -2px rgba(255,59,22,.35)}
+  .dur-sel button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .price-out{margin-top:1.1rem;text-align:center}
+  .tag-low{display:inline-block;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);background:var(--brand-50);border:1px solid rgba(255,59,22,.25);border-radius:999px;padding:.2rem .65rem}
+  .price{margin-top:.5rem;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:.2rem .45rem}
+  .price b{font-size:2rem;font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1.1}
+  .price span{font-size:.85rem;font-weight:500;color:var(--ink-muted)}
+  .save{margin-top:.3rem;font-size:.85rem;color:var(--ink-soft)}
+  .save b{color:var(--ink)}
+  .off{visibility:hidden}
+  .prog .cta{margin-top:1.25rem}
+  .note{margin:2.5rem auto 0;max-width:48rem;text-align:center;font-size:.85rem;color:var(--ink-muted)}
+
+  /* premium */
+  .prem{display:flex;flex-direction:column;height:100%;background:var(--surface-muted);border:1px solid var(--line);border-radius:1.5rem;padding:1.75rem;box-shadow:var(--shadow);transition:transform .3s}
+  .prem:hover{transform:translateY(-4px)}
+  .prem .icon-tile{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+  .prem h4{margin-top:1.25rem;font-size:1.05rem;font-weight:700}
+  .prem .desc{margin-top:.5rem;flex:1;font-size:.9rem;color:var(--ink-muted)}
+  .prem .prem-price{margin-top:1.25rem;font-size:.9rem;color:var(--ink-muted)}
+  .prem .prem-price b{font-size:1.5rem;font-weight:800;color:var(--ink);margin-right:.25rem}
+  .prem-grid{max-width:52rem;margin-left:auto;margin-right:auto}
+
+  /* trust cards */
+  .trust{display:flex;gap:1rem;height:100%;background:#fff;border:1px solid var(--line);border-radius:1.5rem;padding:1.75rem;box-shadow:var(--shadow);transition:transform .3s}
+  .trust:hover{transform:translateY(-4px)}
+  .trust h3{font-size:1.1rem;font-weight:700}
+  .trust p{margin-top:.35rem;font-size:.9rem;color:var(--ink-muted)}
+
+  /* process */
+  .proc-wrap{position:relative;margin-top:4rem}
+  .proc-line{position:absolute;left:0;right:0;top:1.5rem;height:1px;background:linear-gradient(to right,transparent,rgba(255,59,22,.4),transparent);display:none}
+  @media(min-width:1024px){.proc-line{display:block}}
+  .step{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+  @media(min-width:1024px){.step{align-items:flex-start;text-align:left}}
+  .step .num{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:999px;background:var(--brand);color:#fff;font-weight:800;font-size:1.1rem;box-shadow:0 8px 18px -6px rgba(255,59,22,.7)}
+  .step .icon-tile{margin-top:1.25rem}
+  .step h3{margin-top:1rem;font-size:1.1rem;font-weight:700}
+  .step p{margin-top:.35rem;font-size:.9rem;color:var(--ink-muted)}
+
+  /* results */
+  .result{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:1.5rem;padding:1.5rem;box-shadow:var(--shadow)}
+  .result .goal{display:flex;align-items:center;gap:.5rem;color:var(--brand);font-size:.85rem;font-weight:600}
+  .result .goal .ico{width:20px;height:20px}
+  .result h3{margin-top:.75rem;font-size:1.25rem;font-weight:800}
+  .result h3 span{font-size:1rem;font-weight:500;color:var(--ink-muted);margin-left:.35rem}
+  .result .prog-name{font-size:.85rem;font-weight:600;color:var(--ink-soft)}
+  .ba{margin-top:1rem;display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+  @media(max-width:359px){.ba{grid-template-columns:1fr}}
+  .ba figure{position:relative;aspect-ratio:4/5;border-radius:1rem;overflow:hidden;background:var(--surface-muted)}
+  .ba img{width:100%;height:100%;object-fit:cover}
+  .ba figcaption{position:absolute;left:.6rem;top:.6rem;font-size:.65rem;font-weight:800;letter-spacing:.12em;color:#fff;background:rgba(17,17,17,.78);border-radius:999px;padding:.25rem .6rem}
+  .ba .after figcaption{background:var(--brand)}
+  .metrics{margin-top:1.25rem;flex:1;border-top:1px solid var(--line)}
+  .metric{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.4rem 0;font-size:.85rem;border-bottom:1px solid var(--line)}
+  .metric .lbl{font-weight:500;color:var(--ink-soft)}
+  .metric .val{font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:.5rem}
+  .metric .val .from{color:var(--ink-muted)}
+  .metric .val .ico{width:14px;height:14px;color:var(--brand)}
+  .metric-list{padding:.4rem 0;border-bottom:1px solid var(--line)}
+  .metric-list .lbl{font-size:.85rem;font-weight:500;color:var(--ink-soft)}
+  .metric-list ul{margin-top:.4rem;list-style:none;display:flex;flex-direction:column;gap:.25rem}
+  .metric-list li{display:flex;align-items:flex-start;gap:.5rem;font-size:.85rem;color:var(--ink-muted)}
+  .metric-list li::before{content:"";margin-top:.5rem;width:6px;height:6px;border-radius:999px;background:var(--brand);flex:none}
+  .result .hl{margin-top:1.25rem;text-align:center;font-size:1.25rem;font-weight:800;color:var(--brand)}
+
+  /* faq */
+  .faq-list{margin-top:3rem;display:flex;flex-direction:column;gap:1rem;max-width:56rem;margin-left:auto;margin-right:auto}
+  .faq{border:1px solid var(--line);background:#fff;border-radius:1rem;box-shadow:var(--shadow);overflow:hidden;transition:border-color .2s}
+  .faq.open{border-color:rgba(255,59,22,.3)}
+  .faq-q{display:flex;align-items:center;gap:1rem;width:100%;text-align:left;padding:1.25rem;background:none;border:none;cursor:pointer;font-family:inherit}
+  .faq-q .icon-tile{width:2.75rem;height:2.75rem;border-radius:.75rem}
+  .faq-q .qt{flex:1;font-size:1.02rem;font-weight:700;color:var(--ink)}
+  .faq-q .pm{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;color:var(--brand);flex:none}
+  .faq-a{padding:0 1.5rem 1.5rem 5rem;display:none}
+  .faq.open .faq-a{display:block}
+  .faq-a p{font-size:.95rem;color:var(--ink-muted)}
+  @media(max-width:520px){.faq-a{padding-left:1.25rem}}
+
+  /* contact */
+  .channels{margin-top:3rem;display:grid;gap:1rem;grid-template-columns:1fr}
+  @media(min-width:640px){.channels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(min-width:1024px){.channels{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}}
+  .channel{min-width:0;display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.15rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+  .channel:hover{transform:translateY(-2px);border-color:rgba(255,59,22,.4)}
+  .channel:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+  .channel .ring{display:inline-flex;align-items:center;justify-content:center;width:3rem;height:3rem;border-radius:999px;border:1px solid rgba(255,59,22,.3);color:var(--brand);flex:none;transition:all .2s}
+  .channel:hover .ring{background:var(--brand);color:#fff}
+  .channel .txt{min-width:0}
+  .channel b{display:block;font-size:1rem;color:var(--ink)}
+  .channel .txt span{display:block;font-size:.85rem;color:var(--ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+  /* about */
+  .about-grid{position:relative;display:grid;gap:2.5rem;align-items:center}
+  @media(min-width:1024px){.about-grid{grid-template-columns:1fr 1fr;gap:3.5rem}}
+  .about h2{font-size:clamp(2.2rem,5vw,3rem);font-weight:800;margin-top:.75rem}
+  .about .role{margin-top:.75rem;font-size:1.25rem;font-weight:700;color:var(--brand)}
+  .about .intro{margin-top:1.25rem;max-width:36rem;color:var(--ink-muted)}
+  .ach{margin-top:2rem;display:flex;flex-direction:column;gap:.75rem}
+  .ach div{display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem;box-shadow:var(--shadow)}
+  .ach .icon-tile{width:2.75rem;height:2.75rem;border-radius:.75rem}
+  .ach b{font-size:1.1rem;font-weight:700}
+  .about-media{max-width:26rem}
+  @media(min-width:1024px){.about-media{max-width:27rem}}
+  .about-media .portrait img{aspect-ratio:760/1200;object-fit:cover;object-position:center top}
+  .story{margin-top:4rem;border:1px solid var(--line);background:var(--surface-muted);border-radius:2rem;padding:1.75rem 1.25rem}
+  @media(min-width:640px){.story{padding:2.75rem 2.5rem}}
+  @media(min-width:1024px){.story{padding:3.25rem 3rem}}
+  .story-inner{max-width:44rem;margin:0 auto}
+  .story h3{font-size:clamp(1.5rem,3vw,1.9rem);font-weight:800}
+  .story .body{margin-top:1.5rem;display:flex;flex-direction:column;gap:1.25rem}
+  .story .body p{color:var(--ink-soft)}
+  .quote{margin-top:2rem;border-top:1px solid var(--line);padding-top:2rem;display:flex;align-items:flex-start;gap:1rem}
+  .quote .mk{font-size:3rem;line-height:1;color:var(--brand);font-family:Georgia,serif}
+  .quote p{padding-top:.25rem;font-size:1.15rem;font-weight:600;font-style:italic;color:var(--ink)}
+
+  /* footer */
+  footer{background:var(--ink);color:rgba(255,255,255,.8);border-top:1px solid rgba(255,255,255,.1)}
+  .f-grid{display:grid;gap:2.5rem;padding:3.5rem 0}
+  @media(min-width:768px){.f-grid{grid-template-columns:1.4fr 1fr 1.3fr}}
+  .f-grid .logo-word{color:#fff}
+  .f-desc{margin-top:1.25rem;max-width:24rem;font-size:.85rem;color:rgba(255,255,255,.6)}
+  .f-loc{margin-top:1rem;font-size:.85rem;color:rgba(255,255,255,.5)}
+  footer h4{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#fff}
+  footer ul{list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:.65rem}
+  footer ul a{font-size:.85rem;color:rgba(255,255,255,.6);display:inline-flex;align-items:center;gap:.75rem}
+  footer ul a:hover{color:var(--brand)}
+  footer ul a .ico{width:16px;height:16px;color:var(--brand)}
+  .f-legal{border-top:1px solid rgba(255,255,255,.1);padding:2rem 0}
+  .f-legal p{font-size:.72rem;color:rgba(255,255,255,.45);line-height:1.6}
+  .f-copy{margin-top:1.5rem;font-size:.72rem;color:rgba(255,255,255,.4)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease-out,transform .6s ease-out}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-move-right" viewBox="0 0 24 24"><path d="M18 8l4 4-4 4"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-footprints" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11"/><path d="m21 21-1-1"/><path d="m3 3 1 1"/><path d="m18 22 4-4"/><path d="m2 6 4-4"/><path d="m3 10 7-7"/><path d="m14 21 7-7"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-message-square" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-trending-up" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/><path d="M12 18v-2h-.5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M9 12h6"/><path d="M12 9v6"/></symbol>
+    <symbol id="i-bar" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V3c.6 2.6 2.6 4.6 5.5 5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<header id="site-header">
+  <div class="container">
+    <div class="bar">
+      <a href="#top" class="logo" aria-label="NEXT STEP, pagina principală" data-i18n-aria="a.home">
+        <span class="logo-badge"><img src="{{img:logo-black.png}}" alt="Simbol NEXT STEP" data-i18n-alt="a.logo" width="44" height="44" /></span>
+        <span class="logo-word">Next Step</span>
+      </a>
+      <nav class="desktop" aria-label="Navigare principală" data-i18n-aria="a.nav">
+        <ul id="navlist">
+          <li><a href="#despre-mine" data-target="despre-mine"><span data-i18n="nav.about">Despre mine</span><span class="u"></span></a></li>
+          <li><a href="#servicii" data-target="servicii"><span data-i18n="nav.services">Servicii</span><span class="u"></span></a></li>
+          <li><a href="#rezultate" data-target="rezultate"><span data-i18n="nav.results">Rezultate</span><span class="u"></span></a></li>
+          <li><a href="#faq" data-target="faq"><span data-i18n="nav.faq">FAQ</span><span class="u"></span></a></li>
+          <li><a href="#contacte" data-target="contacte"><span data-i18n="nav.contact">Contacte</span><span class="u"></span></a></li>
+        </ul>
+      </nav>
+      <div class="bar-end">
+        <div class="lang" role="group" aria-label="Limba / Language / Язык">
+          <button type="button" data-lang="ro" lang="ro" aria-pressed="true" title="Română">RO</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+          <button type="button" data-lang="ru" lang="ru" aria-pressed="false" title="Русский">RU</button>
+        </div>
+        <a href="#contacte" class="btn btn-primary btn-sm header-cta" data-i18n="cta.book">Programează 1:1</a>
+        <button class="burger" id="burger" aria-label="Deschide meniul" aria-expanded="false">
+          <svg class="ico"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE DRAWER -->
+<div class="drawer-wrap" id="drawer">
+  <div class="backdrop" id="backdrop"></div>
+  <nav class="drawer" aria-label="Navigare mobilă" data-i18n-aria="a.navm">
+    <div class="lang" role="group" aria-label="Limba / Language / Язык">
+      <button type="button" data-lang="ro" lang="ro" aria-pressed="true" title="Română">RO</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+      <button type="button" data-lang="ru" lang="ru" aria-pressed="false" title="Русский">RU</button>
+    </div>
+    <a href="#despre-mine" data-target="despre-mine" data-i18n="nav.about">Despre mine</a>
+    <a href="#servicii" data-target="servicii" data-i18n="nav.services">Servicii</a>
+    <a href="#rezultate" data-target="rezultate" data-i18n="nav.results">Rezultate</a>
+    <a href="#faq" data-target="faq" data-i18n="nav.faq">FAQ</a>
+    <a href="#contacte" data-target="contacte" data-i18n="nav.contact">Contacte</a>
+    <a href="#contacte" class="btn btn-primary btn-block" style="margin-top:1rem;color:#fff" data-i18n="cta.book">Programează 1:1</a>
+  </nav>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <svg class="speed" style="right:-2rem;top:6rem;width:16rem;height:32rem;opacity:.7" viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true">
+      <g stroke-width="2">
+        <line x1="60" y1="-10" x2="-20" y2="410" stroke="#ff3b16" opacity=".85"/>
+        <line x1="90" y1="-10" x2="10" y2="410" stroke="#ff3b16" opacity=".7"/>
+        <line x1="120" y1="-10" x2="40" y2="410" stroke="#ff3b16" opacity=".55"/>
+        <line x1="150" y1="-10" x2="70" y2="410" stroke="#1c1c1c" opacity=".45"/>
+        <line x1="180" y1="-10" x2="100" y2="410" stroke="#1c1c1c" opacity=".4"/>
+      </g>
+    </svg>
+    <div class="container hero-grid">
+      <div>
+        <h1>Take Your <span class="nowrap accent">NEXT STEP</span><br class="hide-sm"/> Towards Victory</h1>
+        <p class="hero-lead" data-i18n="lead">Programe personalizate de alergare, antrenament hibrid, fitness și pregătire fizică.</p>
+        <div class="hero-actions">
+          <a href="#servicii" class="btn btn-primary" style="font-size:1rem;padding:.95rem 1.8rem"><span data-i18n="hero.view">Vezi programele</span> <svg class="ico"><use href="#i-arrow-right"/></svg></a>
+          <a href="#contacte" class="btn btn-secondary" style="font-size:1rem;padding:.95rem 1.8rem"><span data-i18n="cta.book">Programează 1:1</span> <svg class="ico"><use href="#i-calendar-check"/></svg></a>
+        </div>
+      </div>
+      <div class="portrait-wrap hero-media">
+        <div class="portrait-glow"></div>
+        <div class="portrait"><img src="{{img:hero.webp}}" alt="Comerzan Cristian, fondatorul NEXT STEP, antrenor de alergare și fitness" data-i18n-alt="a.hero" width="760" height="950" fetchpriority="high" /></div>
+        <div class="badge-float"><span class="dot" aria-hidden="true"></span><span><b>Comerzan Cristian</b><small data-i18n="hero.badge">Fondator Next Step</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESPRE MINE -->
+  <section class="pad about" id="despre-mine">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="nav.about">Despre mine</span>
+          <h2>Comerzan Cristian</h2>
+          <p class="role" data-i18n="about.role">Antrenor de Alergare și Fitness</p>
+          <p class="intro" data-i18n="about.intro">Cu peste 5 ani de experiență ca atlet și antrenor, am creat NEXT STEP pentru cei care vor să progreseze inteligent și să își atingă obiectivele. Fie că vrei să alergi mai eficient, să devii mai puternic sau să îți îmbunătățești condiția fizică, te ajut să faci următorul pas cu un plan clar și adaptat ție.</p>
+          <div class="ach">
+            <div><span class="icon-tile"><svg class="ico"><use href="#i-trophy"/></svg></span><b data-i18n="about.a1">Maestru al Sportului în atletism</b></div>
+            <div><span class="icon-tile"><svg class="ico"><use href="#i-medal"/></svg></span><b data-i18n="about.a2">3× Campion Național la Alergări de Șosea</b></div>
+            <div><span class="icon-tile"><svg class="ico"><use href="#i-award"/></svg></span><b data-i18n="about.a3">Antrenor Certificat IFBB</b></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="portrait-wrap about-media">
+            <div class="portrait-glow"></div>
+            <div class="portrait"><img src="{{img:about.webp}}" alt="Comerzan Cristian, fondator NEXT STEP" data-i18n-alt="a.about" width="760" height="1200" loading="lazy" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="story reveal">
+       <div class="story-inner">
+        <h3 data-i18n="story.h">Povestea mea</h3>
+        <div class="rule"></div>
+        <div class="body">
+          <p data-i18n="story.p1">Sunt un om simplu, care tinde spre excelență în tot ceea ce face. Pentru mine, progresul este un mod de viață.</p>
+          <p data-i18n="story.p2">De la 15 ani am început să-mi construiesc drumul în sport. Am pornit de la zero și am ajuns la rezultate importante, titluri naționale și experiențe care m-au format atât ca atlet, cât și ca om.</p>
+          <p data-i18n="story.p3">Sunt absolvent IFBB Academy și student USM Antrenament Sportiv și Kinetoterapie, iar scopul meu este să ajut oamenii să își atingă obiectivele prin proiectul NEXT STEP.</p>
+        </div>
+        <div class="quote">
+          <span class="mk">“</span>
+          <p>Do what is right, not what is easy nor what is popular</p>
+        </div>
+       </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICII -->
+  <section class="pad" id="servicii">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i18n="nav.services">Servicii</span>
+        <h2 data-i18n="svc.h">Alege programul potrivit pentru <span class="accent">următorul tău pas</span></h2>
+        <div class="rule"></div>
+        <p data-i18n="svc.p">Fiecare program NEXT STEP este construit în jurul obiectivului tău, nivelului tău actual și timpului pe care îl ai la dispoziție.</p>
+      </div>
+
+      <div class="grid g-prog" style="margin-top:3.5rem" id="programs"></div>
+
+      <div style="margin-top:5rem">
+        <div class="sec-head reveal">
+          <span class="eyebrow" data-i18n="prem.e">Suport Premium</span>
+          <h2 data-i18n="prem.h">Antrenamente individuale</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="grid g2 prem-grid" style="margin-top:3rem" id="premium"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DE CE -->
+  <section class="pad bg-muted" id="de-ce">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i18n="why.e">De ce NEXT STEP</span>
+        <h2 data-i18n="why.h">Un proces clar, nu antrenamente <span class="accent">la întâmplare</span></h2>
+        <div class="rule"></div>
+      </div>
+      <div class="grid g3" style="margin-top:3.5rem" id="trust"></div>
+    </div>
+  </section>
+
+  <!-- PROCES -->
+  <section class="pad" id="proces">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i18n="proc.e">Proces</span>
+        <h2 data-i18n="proc.h">Cum lucrez cu tine</h2>
+        <div class="rule"></div>
+      </div>
+      <div class="proc-wrap">
+        <div class="proc-line"></div>
+        <div class="grid g4" id="steps"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REZULTATE -->
+  <section class="pad bg-muted" id="rezultate">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i18n="nav.results">Rezultate</span>
+        <h2 data-i18n="res.h">Progres și performanță în contexte diferite</h2>
+        <div class="rule"></div>
+      </div>
+      <div class="grid g-res" style="margin-top:3.5rem" id="results"></div>
+      <p class="note" data-i18n="res.note">Rezultatele pot varia în funcție de nivel, consecvență, alimentație, recuperare și context individual.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="pad" id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 data-i18n="faq.h">Întrebări frecvente</h2>
+        <div class="rule"></div>
+      </div>
+      <div class="faq-list" id="faqs"></div>
+    </div>
+  </section>
+
+  <!-- CONTACTE -->
+  <section class="pad" id="contacte">
+    <div class="container">
+      <div class="reveal" style="position:relative">
+        <span class="eyebrow" data-i18n="nav.contact">Contacte</span>
+        <h2 style="font-size:clamp(2.2rem,5vw,3rem);font-weight:800;margin-top:.75rem" data-i18n="ct.h">Hai să facem următorul pas</h2>
+        <div class="rule"></div>
+        <p style="margin-top:1.25rem;max-width:36rem;color:var(--ink-muted)" data-i18n="ct.p">Dacă vrei să începi un program, ai întrebări sau vrei să discutăm despre obiectivul tău, scrie-mi direct. Alegem împreună varianta potrivită pentru tine.</p>
+      </div>
+
+      <div class="channels reveal">
+        <a class="channel" href="tel:+37360791989"><span class="ring"><svg class="ico"><use href="#i-phone"/></svg></span><span class="txt"><b data-i18n="ct.phone">Telefon</b><span>+37360791989</span></span></a>
+        <a class="channel" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nextstep.moldova@gmail.com" target="_blank" rel="noopener noreferrer"><span class="ring"><svg class="ico"><use href="#i-mail"/></svg></span><span class="txt"><b>Email</b><span>nextstep.moldova@gmail.com</span></span></a>
+        <a class="channel" href="https://www.instagram.com/nextstep.trainingclub/" target="_blank" rel="noopener noreferrer"><span class="ring"><svg class="ico"><use href="#i-instagram"/></svg></span><span class="txt"><b>Instagram</b><span>@nextstep.trainingclub</span></span></a>
+        <a class="channel" href="https://www.facebook.com/share/1dDw4nc3Hp/" target="_blank" rel="noopener noreferrer"><span class="ring"><svg class="ico"><use href="#i-facebook"/></svg></span><span class="txt"><b>Facebook</b><span>Facebook</span></span></a>
+        <a class="channel" href="https://t.me/Cristi_Comerzan" target="_blank" rel="noopener noreferrer"><span class="ring"><svg class="ico"><use href="#i-send"/></svg></span><span class="txt"><b>Telegram</b><span>@Cristi_Comerzan</span></span></a>
+        <a class="channel" href="https://www.tiktok.com/@nextstep.trainingclub" target="_blank" rel="noopener noreferrer"><span class="ring"><svg class="ico"><use href="#i-tiktok"/></svg></span><span class="txt"><b>TikTok</b><span>@nextstep.trainingclub</span></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-badge dark"><img src="{{img:logo-white.png}}" alt="Simbol NEXT STEP" data-i18n-alt="a.logo" width="44" height="44"/></span><span class="logo-word">Next Step</span></a>
+        <p class="f-desc" data-i18n="lead">Programe personalizate de alergare, antrenament hibrid, fitness și pregătire fizică.</p>
+        <p class="f-loc" data-i18n="f.loc">Chișinău, Republica Moldova</p>
+      </div>
+      <div>
+        <h4 data-i18n="f.nav">Navigare</h4>
+        <ul>
+          <li><a href="#despre-mine" data-i18n="nav.about">Despre mine</a></li>
+          <li><a href="#servicii" data-i18n="nav.services">Servicii</a></li>
+          <li><a href="#rezultate" data-i18n="nav.results">Rezultate</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contacte" data-i18n="nav.contact">Contacte</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="f.contact">Contact</h4>
+        <ul>
+          <li><a href="tel:+37360791989"><svg class="ico"><use href="#i-phone"/></svg>+37360791989</a></li>
+          <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nextstep.moldova@gmail.com" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#i-mail"/></svg>nextstep.moldova@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/nextstep.trainingclub/" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#i-instagram"/></svg>@nextstep.trainingclub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-legal">
+      <p data-i18n="f.legal">Informațiile de pe acest site au scop educațional și nu înlocuiesc sfatul medical. Consultă un specialist înainte de a începe un program nou de antrenament, mai ales dacă ai probleme medicale sau accidentări. Rezultatele pot varia de la persoană la persoană.</p>
+      <p class="f-copy" data-i18n="f.copy">© 2026 NEXT STEP. Toate drepturile rezervate.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Data ---------- */
+  var programs = [
+    {title:"Running",icon:"i-footprints",desc:"Planuri de alergare personalizate pentru dezvoltarea anduranței, îmbunătățirea economiei alergării și pregătirea pentru curse.",features:["Planificarea volumului și a intensității","Determinarea pragurilor lactice","Feedback și ajustări","Stabilirea zonelor de puls și de intensitate"],cta:"Începe cu Running",
+      plans:[{d:"4 săptămâni",p:1000},{d:"6 luni",p:5400,s:600},{d:"12 luni",p:9600,s:2400,low:true}]},
+    {title:"Hybrid",icon:"i-zap",desc:"O structură de antrenament hibrid în care alergarea și antrenamentul cu rezistență se completează fără să se afecteze reciproc.",features:["Dezvoltarea anduranței","Dezvoltarea masei musculare","Periodizarea ambelor componente","Gestionarea recuperării"],cta:"Începe cu Hybrid",recommended:true,
+      plans:[{d:"4 săptămâni",p:1200},{d:"6 luni",p:6500,s:700},{d:"12 luni",p:11400,s:3000,low:true}]},
+    {title:"Strength",icon:"i-dumbbell",desc:"Antrenamente cu rezistență adaptate pentru hipertrofie, dezvoltarea forței și îmbunătățirea condiționării atletice.",features:["Îmbunătățirea condiției fizice generale","Optimizarea hipertrofiei","Îmbunătățirea compoziției corporale","Dezvoltarea și optimizarea capacităților motrice"],cta:"Începe cu Strength",
+      plans:[{d:"4 săptămâni",p:1000},{d:"6 luni",p:5400,s:600},{d:"12 luni",p:9600,s:2400,low:true}]}
+  ];
+  var premium = [
+    {icon:"i-footprints",title:"Antrenament individual de alergare",desc:"Ședință individuală axată pe tehnica alergării, controlul efortului și obiectivele tale.",price:300,cta:"Programează ședința"},
+    {icon:"i-dumbbell",title:"Antrenament individual de forță",desc:"Ședință individuală în sală, cu exerciții adaptate nivelului și obiectivelor tale, cu accent pe tehnica de execuție.",price:400,cta:"Programează ședința"}
+  ];
+  var trust = [
+    {icon:"i-target",title:"Structură clară",desc:"Știi exact ce ai de făcut, când și de ce."},
+    {icon:"i-message-square",title:"Suport constant",desc:"Primești ghidare, feedback și ajustări pe parcurs."},
+    {icon:"i-trending-up",title:"Progres monitorizat",desc:"Urmărim datele, reacția organismului la efort și evoluția ta."}
+  ];
+  var steps = [
+    {icon:"i-user",title:"Evaluare inițială",desc:"Începem prin a evalua nivelul actual, obiectivele și contextul tău."},
+    {icon:"i-clipboard",title:"Plan personalizat",desc:"Primești un plan clar, realist și adaptat pentru tine."},
+    {icon:"i-trending-up",title:"Monitorizare și ajustări",desc:"Analizăm progresul și ajustăm planul când este nevoie."},
+    {icon:"i-flag",title:"Progres pe termen lung",desc:"Construim consecvență, performanță și disciplină."}
+  ];
+  var results = [
+    {name:"Ciprian",age:"19 ani",program:"Hybrid",goal:"Pregătire fizică pentru lupte",icon:"i-zap",
+      img:{b:"{{img:ciprian-before.webp}}",a:"{{img:ciprian-after.webp}}",bp:"50% 25%",ap:"50% 30%"},
+      metrics:[{k:"l",l:"Îmbunătățit",items:["Forță și anduranță specifică","Stabilitate în luptă","Rezistență la efort de intensitate ridicată"]},{k:"s",l:"Perioadă",v:"20 săptămâni"}],hl:"Campion Mondial XFC"},
+    {name:"Victor",age:"20 ani",program:"Strength",goal:"Masă musculară și forță",icon:"i-dumbbell",
+      img:{b:"{{img:victor-before.webp}}",a:"{{img:victor-after.webp}}",bp:"50% 40%",ap:"50% 30%"},
+      metrics:[{k:"r",l:"Masă corporală",f:"72 kg",t:"78 kg"},{k:"r",l:"Tracțiuni",f:"8",t:"28"},{k:"r",l:"Muscle-up",f:"0",t:"12"},{k:"s",l:"Perioadă",v:"6 luni"}],hl:"+6 kg și +20 tracțiuni"},
+    {name:"Ana Maria",age:"19 ani",program:"Hybrid",goal:"Recompoziție corporală și anduranță",icon:"i-zap",
+      img:{b:"{{img:ana-before.webp}}",a:"{{img:ana-after.webp}}",bp:"50% 30%",ap:"50% 30%"},
+      metrics:[{k:"r",l:"Masă corporală",f:"46 kg",t:"43 kg"},{k:"s",l:"Diferență",v:"−3 kg"},{k:"s",l:"Rezultat sportiv",v:"Podium, locul 2"},{k:"s",l:"Perioadă",v:"16 săptămâni"}],hl:"Locul 2 la Wake Run 2026"},
+    {name:"Dan",age:"38 ani",program:"Running",goal:"Pregătire pentru maraton",icon:"i-footprints",
+      img:{b:"{{img:dan-before.webp}}",a:"{{img:dan-after.webp}}",bp:"50% 30%",ap:"50% 25%"},
+      metrics:[{k:"s",l:"Punct de plecare",v:"Semimaraton în 1:45"},{k:"s",l:"Rezultat",v:"Maraton în 3:30"},{k:"s",l:"Perioadă",v:"16 săptămâni"}],hl:"Maraton în 3:30 după 16 săptămâni de pregătire"}
+  ];
+  var faqs = [
+    {icon:"i-user",q:"Pentru cine sunt programele NEXT STEP?",a:"Programele NEXT STEP sunt pentru persoanele care vor să progreseze organizat și sigur. Sunt potrivite pentru începători care vor să înceapă corect, alergători care vor să devină mai rapizi, persoane care vor să slăbească sau să își îmbunătățească forma fizică și oameni care vor un plan adaptat, nu antrenamente făcute la întâmplare. Fiecare program este ajustat în funcție de nivelul tău, obiectivul tău și timpul pe care îl ai la dispoziție."},
+    {icon:"i-calendar",q:"Cum funcționează programele de antrenament?",a:"Programele sunt structurate de la 4 săptămâni până la 6 sau 12 luni, cu antrenamente planificate în funcție de nivelul tău și de structura aleasă: Running, Hybrid sau Strength. Primești planul complet, explicații, recomandări și suport pe durata programului pentru a te asigura că lucrezi corect și obții rezultate."},
+    {icon:"i-bar",q:"Cum este adaptat planul la nivelul meu?",a:"Planul de antrenament este personalizat în funcție de tine. Analizez nivelul tău actual, experiența, timpul disponibil, obiectivul tău, istoricul de antrenament și, dacă este cazul, rezultatele recente. Pe baza acestor informații, construiesc planul în jurul punctului tău de plecare. Volumul, intensitatea, ritmurile și progresia sunt ajustate pentru un progres constant, fără risc inutil de accidentare."},
+    {icon:"i-shield",q:"Ce se întâmplă dacă planul trebuie adaptat din cauza unei accidentări sau a altor situații?",a:"Dacă apare o accidentare, o boală, o perioadă aglomerată, o călătorie sau orice altă schimbare, planul poate fi ajustat în funcție de situația ta. Sănătatea este mereu pe primul loc. În cazul accidentărilor sau durerilor serioase, recomand și respectarea sfaturilor unui kinetoterapeut, fizioterapeut sau medic sportiv."},
+    {icon:"i-message-square",q:"Oferi suport pe durata programului?",a:"Da. Pe durata programului ofer suport permanent, cu răspuns în cel mai scurt timp, prin telefon și pe rețelele sociale, pentru întrebări, clarificări și ajustări atunci când ai nevoie. Număr de contact: 060791989."},
+    {icon:"i-person",q:"Pot combina alergarea cu sala de forță?",a:"Da. NEXT STEP poate include o structură hibridă, unde alergarea și forța se completează fără să se afecteze reciproc. Planul poate fi construit astfel încât să îți dezvolți rezistența, viteza, forța și forma fizică într-un mod echilibrat."},
+    {icon:"i-target",q:"Cum știu că acest program va funcționa pentru mine?",a:"Planul este construit pe principii clare de antrenament, recuperare și progres. Folosesc aceeași filozofie pe care o aplic și în propria pregătire ca alergător de performanță, dar și în lucrul cu sportivii care vor să își îmbunătățească rezultatele. Diferența o face adaptarea la nivelul tău, obiectivul tău și modul în care răspunzi la antrenament."},
+    {icon:"i-dumbbell",q:"Am nevoie de echipament special pentru antrenamente?",a:"Nu ai nevoie de echipament special pentru a începe. Pentru majoritatea antrenamentelor ai nevoie doar de încălțăminte sport potrivită, haine confortabile pentru mișcare și spațiu pentru alergare sau exerciții. Ai nevoie de acces la sală doar dacă programul tău include antrenamente de forță. Dacă obiectivul tău cere ceva specific, îți voi spune exact ce echipament este necesar înainte să începem."}
+  ];
+
+  /* ---------- Translations ----------
+     Romanian is the source language: static texts are read from the HTML (data-i18n),
+     dynamic texts come from the arrays above. EN/RU below override them. */
+  var STR = {
+    ro:{
+      "ui.rec":"Recomandat","ui.dur":"Durata programului","ui.low":"Cel mai mic cost lunar","ui.save":"Economisești",
+      "ui.session":"/ ședință","ui.goal":"Obiectiv:","ui.program":"Program:","ui.before":"BEFORE","ui.after":"AFTER",
+      "ui.beforeAlt":"înainte","ui.afterAlt":"după","ui.open":"Deschide meniul","ui.close":"Închide meniul",
+      "og.title":"NEXT STEP | Alergare, antrenament hibrid și antrenament de forță",
+      "og.desc":"Programe personalizate de alergare, antrenament hibrid, fitness și pregătire fizică cu Comerzan Cristian."
+    },
+    en:{
+      "meta.title":"NEXT STEP | Personalized running, hybrid and strength training",
+      "meta.desc":"Personalized running, hybrid training, fitness and strength training programs with Comerzan Cristian. Take the next step toward real progress.",
+      "og.title":"NEXT STEP | Running, hybrid training and strength training",
+      "og.desc":"Personalized running, hybrid training, fitness and physical conditioning programs with Comerzan Cristian.",
+      "a.home":"NEXT STEP home page","a.logo":"NEXT STEP symbol","a.nav":"Main navigation","a.navm":"Mobile navigation",
+      "a.hero":"Comerzan Cristian, founder of NEXT STEP, running and fitness coach","a.about":"Comerzan Cristian, founder of NEXT STEP",
+      "nav.about":"About me","nav.services":"Services","nav.results":"Results","nav.faq":"FAQ","nav.contact":"Contact",
+      "cta.book":"Book 1:1",
+      "lead":"Personalized running, hybrid training, fitness and physical conditioning programs.",
+      "hero.view":"View programs","hero.badge":"Founder of Next Step",
+      "about.role":"Running & Fitness Coach",
+      "about.intro":"I’ve spent more than 5 years as an athlete and coach, and I created NEXT STEP for people who want to train smart and reach their goals. Whether you want to run more efficiently, get stronger or get fitter, I’ll help you take the next step with a clear plan built around you.",
+      "about.a1":"Master of Sport in Athletics","about.a2":"3× National Road Running Champion","about.a3":"IFBB Certified Coach",
+      "story.h":"My story",
+      "story.p1":"I’m a down-to-earth person who aims for excellence in everything I do. Progress is a way of life for me.",
+      "story.p2":"I took up sport at 15 and started from zero. Since then I’ve won national titles and gone through experiences that shaped me as an athlete and as a person.",
+      "story.p3":"I graduated from the IFBB Academy and I’m studying Sports Training and Kinesiotherapy at USM. Through NEXT STEP, I want to help people reach their goals.",
+      "svc.h":"Choose the right program for <span class=\"accent\">your next step</span>",
+      "svc.p":"Every NEXT STEP program is built around your goal, your current level and the time you have.",
+      "prem.e":"Premium support","prem.h":"One-on-one training",
+      "why.e":"Why NEXT STEP","why.h":"A clear process, not <span class=\"accent\">random workouts</span>",
+      "proc.e":"Process","proc.h":"How I work with you",
+      "res.h":"Progress and performance in different contexts",
+      "res.note":"Results may vary depending on level, consistency, nutrition, recovery and individual context.",
+      "faq.h":"Frequently asked questions",
+      "ct.h":"Let’s take the next step",
+      "ct.p":"If you want to start a program, have a question or want to talk about your goal, message me directly and we’ll pick the right option together.",
+      "ct.phone":"Phone",
+      "f.loc":"Chișinău, Republic of Moldova","f.nav":"Navigation","f.contact":"Contact",
+      "f.legal":"The information on this website is for educational purposes and does not replace medical advice. Consult a specialist before starting a new training program, especially if you have medical conditions or injuries. Results may vary from person to person.",
+      "f.copy":"© 2026 NEXT STEP. All rights reserved.",
+      "ui.rec":"Recommended","ui.dur":"Program length","ui.low":"Lowest monthly cost","ui.save":"You save",
+      "ui.session":"/ session","ui.goal":"Goal:","ui.program":"Program:","ui.before":"BEFORE","ui.after":"AFTER",
+      "ui.beforeAlt":"before","ui.afterAlt":"after","ui.open":"Open menu","ui.close":"Close menu"
+    },
+    ru:{
+      "meta.title":"NEXT STEP | Персональные тренировки: бег, гибридный и силовой тренинг",
+      "meta.desc":"Персональные программы по бегу, гибридным тренировкам, фитнесу и силовой подготовке с Comerzan Cristian. Сделай следующий шаг к реальному прогрессу.",
+      "og.title":"NEXT STEP | Бег, гибридные и силовые тренировки",
+      "og.desc":"Персональные программы по бегу, гибридным тренировкам, фитнесу и физической подготовке с Comerzan Cristian.",
+      "a.home":"NEXT STEP, главная страница","a.logo":"Символ NEXT STEP","a.nav":"Основная навигация","a.navm":"Мобильная навигация",
+      "a.hero":"Comerzan Cristian, основатель NEXT STEP, тренер по бегу и фитнесу","a.about":"Comerzan Cristian, основатель NEXT STEP",
+      "nav.about":"Обо мне","nav.services":"Услуги","nav.results":"Результаты","nav.faq":"FAQ","nav.contact":"Контакты",
+      "cta.book":"Записаться 1:1",
+      "lead":"Персональные программы по бегу, гибридным тренировкам, фитнесу и физической подготовке.",
+      "hero.view":"Смотреть программы","hero.badge":"Основатель Next Step",
+      "about.role":"Тренер по бегу и фитнесу",
+      "about.intro":"У меня более 5 лет опыта как у спортсмена и тренера. Я создал NEXT STEP для тех, кто хочет прогрессировать осознанно и достигать своих целей. Если ты хочешь бегать эффективнее, стать сильнее или улучшить физическую форму, я помогу тебе сделать следующий шаг с чётким планом, составленным под тебя.",
+      "about.a1":"Мастер спорта по лёгкой атлетике","about.a2":"3× национальный чемпион по шоссейному бегу","about.a3":"Сертифицированный тренер IFBB",
+      "story.h":"Моя история",
+      "story.p1":"Я простой человек, который стремится к совершенству во всём, что делает. Для меня прогресс стал образом жизни.",
+      "story.p2":"В спорт я пришёл в 15 лет и начинал с нуля. С тех пор у меня появились национальные титулы и опыт, который сформировал меня и как спортсмена, и как человека.",
+      "story.p3":"Я окончил IFBB Academy и учусь в USM по специальности «Спортивная тренировка и кинезитерапия». Через проект NEXT STEP я хочу помогать людям достигать их целей.",
+      "svc.h":"Выбери программу для <span class=\"accent\">своего следующего шага</span>",
+      "svc.p":"Каждая программа NEXT STEP строится вокруг твоей цели, твоего текущего уровня и времени, которое у тебя есть.",
+      "prem.e":"Премиум-поддержка","prem.h":"Индивидуальные тренировки",
+      "why.e":"Почему NEXT STEP","why.h":"Чёткий процесс, а не <span class=\"accent\">случайные тренировки</span>",
+      "proc.e":"Процесс","proc.h":"Как я работаю с тобой",
+      "res.h":"Прогресс и результаты в разных условиях",
+      "res.note":"Результаты могут отличаться в зависимости от уровня, регулярности, питания, восстановления и индивидуальных особенностей.",
+      "faq.h":"Частые вопросы",
+      "ct.h":"Давай сделаем следующий шаг",
+      "ct.p":"Если хочешь начать программу, у тебя есть вопросы или хочешь обсудить свою цель, напиши мне напрямую, и мы вместе подберём подходящий вариант.",
+      "ct.phone":"Телефон",
+      "f.loc":"Кишинёв, Республика Молдова","f.nav":"Навигация","f.contact":"Контакты",
+      "f.legal":"Информация на этом сайте носит образовательный характер и не заменяет консультацию врача. Перед началом новой программы тренировок проконсультируйся со специалистом, особенно если у тебя есть проблемы со здоровьем или травмы. Результаты могут отличаться у разных людей.",
+      "f.copy":"© 2026 NEXT STEP. Все права защищены.",
+      "ui.rec":"Рекомендуем","ui.dur":"Длительность программы","ui.low":"Самая выгодная цена в месяц","ui.save":"Экономия",
+      "ui.session":"/ занятие","ui.goal":"Цель:","ui.program":"Программа:","ui.before":"ДО","ui.after":"ПОСЛЕ",
+      "ui.beforeAlt":"до","ui.afterAlt":"после","ui.open":"Открыть меню","ui.close":"Закрыть меню"
+    }
+  };
+
+  /* Text overlays for the data arrays (same order/shape as the Romanian originals). */
+  var DATA = {
+    en:{
+      programs:[
+        {desc:"Personalized running plans to build endurance, improve running economy and prepare for races.",features:["Volume and intensity planning","Lactate threshold testing","Feedback and adjustments","Heart rate and intensity zones"],cta:"Start with Running",plans:[{d:"4 weeks"},{d:"6 months"},{d:"12 months"}]},
+        {desc:"A hybrid training structure where running and resistance training complement each other without getting in each other’s way.",features:["Endurance development","Muscle mass development","Periodization of both components","Recovery management"],cta:"Start with Hybrid",plans:[{d:"4 weeks"},{d:"6 months"},{d:"12 months"}]},
+        {desc:"Resistance training designed for hypertrophy, strength development and better athletic conditioning.",features:["Better general fitness","Optimized hypertrophy","Improved body composition","Developing and optimizing motor abilities"],cta:"Start with Strength",plans:[{d:"4 weeks"},{d:"6 months"},{d:"12 months"}]}
+      ],
+      premium:[
+        {title:"One-on-one running session",desc:"A private session focused on running technique, effort control and your goals.",cta:"Book a session"},
+        {title:"One-on-one strength session",desc:"A private gym session with exercises tailored to your level and goals, with a focus on proper technique.",cta:"Book a session"}
+      ],
+      trust:[
+        {title:"Clear structure",desc:"You know exactly what to do, when and why."},
+        {title:"Constant support",desc:"You get guidance, feedback and adjustments along the way."},
+        {title:"Tracked progress",desc:"We track the data, how your body responds to training and how you progress."}
+      ],
+      steps:[
+        {title:"Initial assessment",desc:"We start by looking at your current level, your goals and your circumstances."},
+        {title:"Personalized plan",desc:"You get a clear, realistic plan tailored to you."},
+        {title:"Monitoring & adjustments",desc:"We review your progress and adjust the plan when needed."},
+        {title:"Long-term progress",desc:"We build consistency, performance and discipline."}
+      ],
+      results:[
+        {age:"19 years old",goal:"Physical preparation for combat sports",metrics:[{l:"Improved",items:["Sport-specific strength and endurance","Stability in the fight","Tolerance to high-intensity effort"]},{l:"Period",v:"20 weeks"}],hl:"XFC World Champion"},
+        {age:"20 years old",goal:"Muscle mass and strength",metrics:[{l:"Body mass"},{l:"Pull-ups"},{l:"Muscle-ups"},{l:"Period",v:"6 months"}],hl:"+6 kg and +20 pull-ups"},
+        {age:"19 years old",goal:"Body recomposition and endurance",metrics:[{l:"Body mass"},{l:"Difference"},{l:"Race result",v:"Podium, 2nd place"},{l:"Period",v:"16 weeks"}],hl:"2nd place at Wake Run 2026"},
+        {age:"38 years old",goal:"Marathon preparation",metrics:[{l:"Starting point",v:"Half marathon in 1:45"},{l:"Result",v:"Marathon in 3:30"},{l:"Period",v:"16 weeks"}],hl:"3:30 marathon after 16 weeks of training"}
+      ],
+      faqs:[
+        {q:"Who are the NEXT STEP programs for?",a:"NEXT STEP programs are for people who want to progress in an organized and safe way. They suit beginners who want to start the right way, runners who want to get faster, people who want to lose weight or improve their fitness, and anyone who wants a tailored plan instead of random workouts. Every program is adjusted to your level, your goal and the time you have."},
+        {q:"How do the training programs work?",a:"Programs run from 4 weeks up to 6 or 12 months, with workouts planned around your level and the structure you choose: Running, Hybrid or Strength. You get the complete plan, explanations, recommendations and support throughout the program, so you train correctly and get results."},
+        {q:"How is the plan adapted to my level?",a:"Your training plan is personalized to you. I look at your current level, experience, available time, goal, training history and, where relevant, your recent results. Based on this, I build the plan around your starting point. Volume, intensity, paces and progression are adjusted for steady progress, without unnecessary injury risk."},
+        {q:"What if the plan has to change because of an injury or something else?",a:"If an injury, illness, a busy period, travel or any other change comes up, the plan can be adjusted to your situation. Health always comes first. For injuries or serious pain, I also recommend following the advice of a kinesiotherapist, physiotherapist or sports doctor."},
+        {q:"Do you offer support during the program?",a:"Yes. Throughout the program you can reach me by phone or on social media with questions, clarifications or requests for adjustments, and I’ll reply as soon as I can. Contact number: 060791989."},
+        {q:"Can I combine running with strength training?",a:"Yes. NEXT STEP can include a hybrid structure where running and strength training complement each other without getting in each other’s way. The plan can be built so you develop endurance, speed, strength and fitness in a balanced way."},
+        {q:"How do I know this program will work for me?",a:"The plan is built on clear principles of training, recovery and progression. I use the same philosophy I apply in my own preparation as a performance runner and in my work with athletes who want to improve their results. The difference comes from adapting it to your level, your goal and how you respond to training."},
+        {q:"Do I need special equipment for the workouts?",a:"You don’t need special equipment to get started. For most workouts you only need proper sports shoes, comfortable clothes to move in and space to run or exercise. You only need gym access if your program includes strength training. If your goal calls for something specific, I’ll tell you exactly what equipment you need before we start."}
+      ]
+    },
+    ru:{
+      programs:[
+        {desc:"Персональные планы бега для развития выносливости, улучшения экономичности бега и подготовки к забегам.",features:["Планирование объёма и интенсивности","Определение лактатных порогов","Обратная связь и корректировки","Определение пульсовых зон и зон интенсивности"],cta:"Начать с Running",plans:[{d:"4 недели"},{d:"6 месяцев"},{d:"12 месяцев"}]},
+        {desc:"Гибридная структура тренировок, в которой бег и силовые тренировки дополняют друг друга и не конфликтуют между собой.",features:["Развитие выносливости","Развитие мышечной массы","Периодизация обоих компонентов","Управление восстановлением"],cta:"Начать с Hybrid",plans:[{d:"4 недели"},{d:"6 месяцев"},{d:"12 месяцев"}]},
+        {desc:"Силовые тренировки, адаптированные для гипертрофии, развития силы и улучшения атлетической подготовки.",features:["Улучшение общей физической формы","Оптимизация гипертрофии","Улучшение композиции тела","Развитие и оптимизация двигательных качеств"],cta:"Начать со Strength",plans:[{d:"4 недели"},{d:"6 месяцев"},{d:"12 месяцев"}]}
+      ],
+      premium:[
+        {title:"Индивидуальная тренировка по бегу",desc:"Индивидуальное занятие с упором на технику бега, контроль нагрузки и твои цели.",cta:"Записаться на занятие"},
+        {title:"Индивидуальная силовая тренировка",desc:"Индивидуальное занятие в зале с упражнениями под твой уровень и цели, с акцентом на технику выполнения.",cta:"Записаться на занятие"}
+      ],
+      trust:[
+        {title:"Чёткая структура",desc:"Ты точно знаешь, что делать, когда и зачем."},
+        {title:"Постоянная поддержка",desc:"Ты получаешь сопровождение, обратную связь и корректировки по ходу программы."},
+        {title:"Контроль прогресса",desc:"Мы отслеживаем данные, реакцию организма на нагрузку и твою динамику."}
+      ],
+      steps:[
+        {title:"Первичная оценка",desc:"Мы начинаем с оценки твоего текущего уровня, целей и обстоятельств."},
+        {title:"Персональный план",desc:"Ты получаешь чёткий, реалистичный план, составленный под тебя."},
+        {title:"Контроль и корректировки",desc:"Мы анализируем прогресс и корректируем план, когда это нужно."},
+        {title:"Долгосрочный прогресс",desc:"Мы выстраиваем регулярность, результативность и дисциплину."}
+      ],
+      results:[
+        {age:"19 лет",goal:"Физическая подготовка к единоборствам",metrics:[{l:"Улучшено",items:["Специальная сила и выносливость","Устойчивость в бою","Выносливость при высокоинтенсивной нагрузке"]},{l:"Период",v:"20 недель"}],hl:"Чемпион мира XFC"},
+        {age:"20 лет",goal:"Мышечная масса и сила",metrics:[{l:"Масса тела",f:"72 кг",t:"78 кг"},{l:"Подтягивания"},{l:"Выходы силой"},{l:"Период",v:"6 месяцев"}],hl:"+6 кг и +20 подтягиваний"},
+        {age:"19 лет",goal:"Рекомпозиция тела и выносливость",metrics:[{l:"Масса тела",f:"46 кг",t:"43 кг"},{l:"Разница",v:"−3 кг"},{l:"Спортивный результат",v:"Подиум, 2-е место"},{l:"Период",v:"16 недель"}],hl:"2-е место на Wake Run 2026"},
+        {age:"38 лет",goal:"Подготовка к марафону",metrics:[{l:"Исходный уровень",v:"Полумарафон за 1:45"},{l:"Результат",v:"Марафон за 3:30"},{l:"Период",v:"16 недель"}],hl:"Марафон за 3:30 после 16 недель подготовки"}
+      ],
+      faqs:[
+        {q:"Для кого программы NEXT STEP?",a:"Программы NEXT STEP созданы для тех, кто хочет прогрессировать организованно и безопасно. Они подходят новичкам, которые хотят начать правильно, бегунам, которые хотят стать быстрее, тем, кто хочет похудеть или улучшить физическую форму, и всем, кому нужен адаптированный план, а не случайные тренировки. Каждая программа настраивается под твой уровень, твою цель и время, которое у тебя есть."},
+        {q:"Как устроены программы тренировок?",a:"Программы рассчитаны на срок от 4 недель до 6 или 12 месяцев, а тренировки планируются в соответствии с твоим уровнем и выбранным направлением: Running, Hybrid или Strength. Ты получаешь полный план, объяснения, рекомендации и поддержку на протяжении всей программы, чтобы тренироваться правильно и получать результат."},
+        {q:"Как план адаптируется под мой уровень?",a:"План тренировок составляется персонально под тебя. Я анализирую твой текущий уровень, опыт, свободное время, цель, историю тренировок и, при необходимости, недавние результаты. На основе этой информации я строю план от твоей отправной точки. Объём, интенсивность, темп и прогрессия настраиваются для стабильного прогресса без лишнего риска травм."},
+        {q:"Что если план нужно изменить из-за травмы или других обстоятельств?",a:"Если появляется травма, болезнь, загруженный период, поездка или любые другие изменения, план можно скорректировать под твою ситуацию. Здоровье всегда на первом месте. При травмах или серьёзных болях я также рекомендую следовать советам кинезитерапевта, физиотерапевта или спортивного врача."},
+        {q:"Есть ли поддержка во время программы?",a:"Да. Всю программу я на связи по телефону и в социальных сетях и в кратчайшие сроки отвечаю на вопросы, уточнения и просьбы о корректировках. Контактный номер: 060791989."},
+        {q:"Можно ли совмещать бег и силовые тренировки?",a:"Да. NEXT STEP может включать гибридную структуру, где бег и силовые тренировки дополняют друг друга и не конфликтуют между собой. План можно построить так, чтобы сбалансированно развивать выносливость, скорость, силу и физическую форму."},
+        {q:"Как понять, что программа подойдёт именно мне?",a:"План строится на чётких принципах тренировки, восстановления и прогресса. Я использую ту же философию, которую применяю в собственной подготовке как бегун высокого уровня, а также в работе со спортсменами, которые хотят улучшить свои результаты. Разница в том, что план подстраивается под твой уровень, твою цель и то, как ты реагируешь на тренировки."},
+        {q:"Нужен ли специальный инвентарь для тренировок?",a:"Для начала специальный инвентарь не нужен. Для большинства тренировок достаточно подходящей спортивной обуви, удобной одежды и места для бега или упражнений. Доступ в зал нужен, только если программа включает силовые тренировки. Если для твоей цели понадобится что-то особенное, я заранее скажу, какой инвентарь нужен."}
+      ]
+    }
+  };
+
+  function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML;}
+  function ico(id){return '<svg class="ico"><use href="#'+id+'"/></svg>';}
+  function el(html){var t=document.createElement("template");t.innerHTML=html.trim();return t.content.firstElementChild;}
+  /* Deep-merge a translation overlay onto the Romanian data (arrays merged by index). */
+  function merge(base,over){
+    if(over===undefined) return base;
+    if(Array.isArray(base)) return base.map(function(b,i){return merge(b,over[i]);});
+    if(base&&typeof base==="object"){var o={};for(var k in base) o[k]=merge(base[k],over[k]);return o;}
+    return over;
+  }
+
+  var LANGS=["ro","en","ru"], lang="ro", D, firstRender=true;
+  function t(k){return (STR[lang]&&STR[lang][k]!=null)?STR[lang][k]:STR.ro[k];}
+  var SEP={ro:".",en:",",ru:"\u00a0"};
+  function mdl(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,SEP[lang])+" MDL";}
+
+  /* Harvest the Romanian static texts from the HTML once, so the HTML stays the RO source. */
+  var i18nNodes=Array.prototype.slice.call(document.querySelectorAll("[data-i18n]"));
+  var altNodes=Array.prototype.slice.call(document.querySelectorAll("[data-i18n-alt]"));
+  var ariaNodes=Array.prototype.slice.call(document.querySelectorAll("[data-i18n-aria]"));
+  i18nNodes.forEach(function(n){var k=n.getAttribute("data-i18n");if(STR.ro[k]==null) STR.ro[k]=n.innerHTML.trim();});
+  altNodes.forEach(function(n){STR.ro[n.getAttribute("data-i18n-alt")]=n.getAttribute("alt");});
+  ariaNodes.forEach(function(n){STR.ro[n.getAttribute("data-i18n-aria")]=n.getAttribute("aria-label");});
+  STR.ro["meta.title"]=document.title;
+  var metaDesc=document.querySelector('meta[name="description"]'), ogT=document.querySelector('meta[property="og:title"]'),
+      ogD=document.querySelector('meta[property="og:description"]'), ogL=document.querySelector('meta[property="og:locale"]');
+  STR.ro["meta.desc"]=metaDesc.getAttribute("content");
+
+  /* ---------- Render programs (each card has its own duration selector) ---------- */
+  var pc=document.getElementById("programs"), progSel=[];
+  function renderPrograms(){
+    pc.innerHTML="";
+    D.programs.forEach(function(p,pi){
+      var cur=progSel[pi]||0;
+      var feats=p.features.map(function(f){return '<li>'+ico("i-check-circle")+esc(f)+'</li>';}).join("");
+      var opts=p.plans.map(function(o,i){
+        return '<button type="button" role="radio" aria-checked="'+(i===cur?"true":"false")+'" tabindex="'+(i===cur?"0":"-1")+'">'+esc(o.d)+'</button>';
+      }).join("");
+      var card=el(
+        '<article class="prog reveal'+(p.recommended?" featured":"")+'">'+
+        (p.recommended?'<span class="rec">'+esc(t("ui.rec"))+'</span>':'')+
+        '<span class="icon-tile">'+ico(p.icon)+'</span>'+
+        '<h3>'+esc(p.title)+'</h3><p>'+esc(p.desc)+'</p>'+
+        '<ul class="feat">'+feats+'</ul>'+
+        '<div class="price-box">'+
+          '<div class="dur-sel" role="radiogroup" aria-label="'+esc(t("ui.dur")+" "+p.title)+'">'+opts+'</div>'+
+          '<div class="price-out" aria-live="polite">'+
+            '<span class="tag-low">'+esc(t("ui.low"))+'</span>'+
+            '<p class="price"><b></b><span></span></p>'+
+            '<p class="save"></p>'+
+          '</div>'+
+          '<div class="cta"><a href="#contacte" class="btn '+(p.recommended?"btn-primary":"btn-secondary")+' btn-block">'+esc(p.cta)+' '+ico("i-arrow-right")+'</a></div>'+
+        '</div></article>'
+      );
+      pc.appendChild(card);
+      var radios=Array.prototype.slice.call(card.querySelectorAll('[role="radio"]'));
+      var tag=card.querySelector(".tag-low"), amount=card.querySelector(".price b"), per=card.querySelector(".price span"), save=card.querySelector(".save");
+      function select(i,focus){
+        progSel[pi]=i;
+        radios.forEach(function(r,j){ r.setAttribute("aria-checked",j===i?"true":"false"); r.tabIndex=j===i?0:-1; });
+        if(focus) radios[i].focus();
+        var o=p.plans[i];
+        amount.textContent=mdl(o.p);
+        per.textContent="/ "+o.d;
+        if(o.s){ save.innerHTML=esc(t("ui.save"))+" <b>"+mdl(o.s)+"</b>"; save.classList.remove("off"); }
+        else { save.innerHTML="&nbsp;"; save.classList.add("off"); }
+        tag.classList.toggle("off",!o.low);
+        tag.setAttribute("aria-hidden",o.low?"false":"true");
+      }
+      radios.forEach(function(r,i){
+        r.addEventListener("click",function(){ select(i,false); });
+        r.addEventListener("keydown",function(e){
+          var n=radios.length, j=null;
+          if(e.key==="ArrowRight"||e.key==="ArrowDown") j=(i+1)%n;
+          else if(e.key==="ArrowLeft"||e.key==="ArrowUp") j=(i-1+n)%n;
+          else if(e.key==="Home") j=0;
+          else if(e.key==="End") j=n-1;
+          if(j!==null){ e.preventDefault(); select(j,true); }
+        });
+      });
+      select(cur,false);
+    });
+  }
+
+  /* ---------- Render premium ---------- */
+  var pr=document.getElementById("premium");
+  function renderPremium(){
+    pr.innerHTML="";
+    D.premium.forEach(function(p){
+      pr.appendChild(el(
+        '<div class="prem reveal"><span class="icon-tile">'+ico(p.icon)+'</span>'+
+        '<h4>'+esc(p.title)+'</h4><p class="desc">'+esc(p.desc)+'</p>'+
+        '<p class="prem-price"><b>'+mdl(p.price)+'</b>'+esc(t("ui.session"))+'</p>'+
+        '<div style="margin-top:1rem"><a href="#contacte" class="btn btn-ghost">'+esc(p.cta)+' '+ico("i-arrow-right")+'</a></div></div>'
+      ));
+    });
+  }
+
+  /* ---------- Render trust ---------- */
+  var tc=document.getElementById("trust");
+  function renderTrust(){
+    tc.innerHTML="";
+    D.trust.forEach(function(x){
+      tc.appendChild(el(
+        '<div class="trust reveal"><span class="icon-tile sm">'+ico(x.icon)+'</span>'+
+        '<div><h3>'+esc(x.title)+'</h3><p>'+esc(x.desc)+'</p></div></div>'
+      ));
+    });
+  }
+
+  /* ---------- Render steps ---------- */
+  var sc=document.getElementById("steps");
+  function renderSteps(){
+    sc.innerHTML="";
+    D.steps.forEach(function(s,i){
+      sc.appendChild(el(
+        '<div class="step reveal"><span class="num">'+(i+1)+'</span>'+
+        '<span class="icon-tile sm">'+ico(s.icon)+'</span>'+
+        '<h3>'+esc(s.title)+'</h3><p>'+esc(s.desc)+'</p></div>'
+      ));
+    });
+  }
+
+  /* ---------- Render results ---------- */
+  var rc=document.getElementById("results");
+  function renderResults(){
+    rc.innerHTML="";
+    D.results.forEach(function(r){
+      var m=r.metrics.map(function(x){
+        if(x.k==="l"){
+          return '<div class="metric-list"><span class="lbl">'+esc(x.l)+':</span><ul>'+x.items.map(function(it){return '<li>'+esc(it)+'</li>';}).join("")+'</ul></div>';
+        }
+        if(x.k==="r"){
+          return '<div class="metric"><span class="lbl">'+esc(x.l)+':</span><span class="val"><span class="from">'+esc(x.f)+'</span>'+ico("i-move-right")+'<span>'+esc(x.t)+'</span></span></div>';
+        }
+        return '<div class="metric"><span class="lbl">'+esc(x.l)+':</span><span class="val">'+esc(x.v)+'</span></div>';
+      }).join("");
+      rc.appendChild(el(
+        '<article class="result reveal">'+
+        '<div class="goal">'+ico(r.icon)+'<span>'+esc(t("ui.goal"))+' '+esc(r.goal)+'</span></div>'+
+        '<h3>'+esc(r.name)+'<span>'+esc(r.age)+'</span></h3>'+
+        '<p class="prog-name">'+esc(t("ui.program"))+' '+esc(r.program)+'</p>'+
+        '<div class="ba">'+
+        '<figure><img src="'+r.img.b+'" alt="'+esc(r.name+", "+t("ui.beforeAlt"))+'" loading="lazy" decoding="async" style="object-position:'+r.img.bp+'"/><figcaption>'+esc(t("ui.before"))+'</figcaption></figure>'+
+        '<figure class="after"><img src="'+r.img.a+'" alt="'+esc(r.name+", "+t("ui.afterAlt"))+'" loading="lazy" decoding="async" style="object-position:'+r.img.ap+'"/><figcaption>'+esc(t("ui.after"))+'</figcaption></figure>'+
+        '</div>'+
+        '<div class="metrics">'+m+'</div>'+
+        '<p class="hl">'+esc(r.hl)+'</p></article>'
+      ));
+    });
+  }
+
+  /* ---------- Render FAQ ---------- */
+  var fc=document.getElementById("faqs");
+  function renderFaqs(){
+    fc.innerHTML="";
+    D.faqs.forEach(function(f,i){
+      var item=el(
+        '<div class="faq reveal'+(i===0?" open":"")+'">'+
+        '<button class="faq-q" aria-expanded="'+(i===0?"true":"false")+'">'+
+        '<span class="icon-tile">'+ico(f.icon)+'</span>'+
+        '<span class="qt">'+esc(f.q)+'</span>'+
+        '<span class="pm">'+ico(i===0?"i-minus":"i-plus")+'</span></button>'+
+        '<div class="faq-a"><p>'+esc(f.a)+'</p></div></div>'
+      );
+      fc.appendChild(item);
+      var btn=item.querySelector(".faq-q");
+      btn.addEventListener("click",function(){
+        var isOpen=item.classList.toggle("open");
+        btn.setAttribute("aria-expanded",isOpen?"true":"false");
+        item.querySelector(".pm").innerHTML=ico(isOpen?"i-minus":"i-plus");
+      });
+    });
+  }
+
+  /* ---------- Apply a language ---------- */
+  var BASE={programs:programs,premium:premium,trust:trust,steps:steps,results:results,faqs:faqs};
+  var LOCALE={ro:"ro_RO",en:"en_US",ru:"ru_RU"};
+  var drawerOpen=false;
+  function setLang(l,persist){
+    if(LANGS.indexOf(l)<0) l="ro";
+    lang=l;
+    var ov=DATA[l]||{}, k;
+    D={}; for(k in BASE) D[k]=merge(BASE[k],ov[k]);
+    document.documentElement.lang=l;
+    document.title=t("meta.title");
+    metaDesc.setAttribute("content",t("meta.desc"));
+    ogT.setAttribute("content",t("og.title")); ogD.setAttribute("content",t("og.desc")); ogL.setAttribute("content",LOCALE[l]);
+    i18nNodes.forEach(function(n){n.innerHTML=t(n.getAttribute("data-i18n"));});
+    altNodes.forEach(function(n){n.setAttribute("alt",t(n.getAttribute("data-i18n-alt")));});
+    ariaNodes.forEach(function(n){n.setAttribute("aria-label",t(n.getAttribute("data-i18n-aria")));});
+    document.querySelectorAll(".lang [data-lang]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===l?"true":"false");});
+    renderPrograms(); renderPremium(); renderTrust(); renderSteps(); renderResults(); renderFaqs();
+    if(!firstRender){ document.querySelectorAll(".reveal").forEach(function(n){n.classList.add("in");}); }
+    firstRender=false;
+    document.getElementById("burger").setAttribute("aria-label",t(drawerOpen?"ui.close":"ui.open"));
+    if(persist){
+      try{localStorage.setItem("ns-lang",l);}catch(e){}
+      try{var u=new URL(location.href); if(l==="ro") u.searchParams.delete("lang"); else u.searchParams.set("lang",l); history.replaceState(null,"",u.toString());}catch(e){}
+    }
+    document.documentElement.classList.remove("i18n-wait");
+  }
+  var initial=(location.search.match(/[?&]lang=(ro|en|ru)\b/)||[])[1];
+  if(!initial){ try{initial=localStorage.getItem("ns-lang");}catch(e){} }
+  if(!initial){ var nl=(navigator.language||"").slice(0,2).toLowerCase(); initial=(nl==="ru"||nl==="en")?nl:"ro"; }
+  setLang(initial,false);
+  document.querySelectorAll(".lang [data-lang]").forEach(function(b){
+    b.addEventListener("click",function(){ setLang(b.getAttribute("data-lang"),true); });
+  });
+
+  /* ---------- Header scroll shadow ---------- */
+  var header=document.getElementById("site-header");
+  function onScroll(){ if(window.scrollY>8) header.classList.add("scrolled"); else header.classList.remove("scrolled"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+
+  /* ---------- Mobile drawer ---------- */
+  var drawer=document.getElementById("drawer"), burger=document.getElementById("burger");
+  function setDrawer(open){
+    drawer.classList.toggle("open",open);
+    burger.setAttribute("aria-expanded",open?"true":"false");
+    drawerOpen=open;
+    burger.setAttribute("aria-label",t(open?"ui.close":"ui.open"));
+    burger.innerHTML=open?ico("i-x"):ico("i-menu");
+    document.body.style.overflow=open?"hidden":"";
+  }
+  burger.addEventListener("click",function(){ setDrawer(!drawer.classList.contains("open")); });
+  document.getElementById("backdrop").addEventListener("click",function(){ setDrawer(false); });
+  drawer.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ setDrawer(false); }); });
+
+  /* ---------- Scroll spy ---------- */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll("[data-target]"));
+  var ids=["despre-mine","servicii","rezultate","faq","contacte"];
+  var sections=ids.map(function(id){return document.getElementById(id);}).filter(Boolean);
+  function setActive(id){
+    navLinks.forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-target")===id); });
+  }
+  if("IntersectionObserver" in window){
+    var spy=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting) setActive(e.target.id); });
+    },{rootMargin:"-45% 0px -50% 0px",threshold:0});
+    sections.forEach(function(s){ spy.observe(s); });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce || !("IntersectionObserver" in window)){
+    document.querySelectorAll(".reveal").forEach(function(n){n.classList.add("in");});
+  }else{
+    var ro=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); ro.unobserve(e.target);} });
+    },{rootMargin:"-60px",threshold:0.05});
+    document.querySelectorAll(".reveal").forEach(function(n){ ro.observe(n); });
+  }
+
+  /* year already static (2026) */
+})();
+</script>
+</body>
+</html>
