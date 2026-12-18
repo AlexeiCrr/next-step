@@ -8,8 +8,11 @@ fonturile sistemului dacă ești offline).
 
 ## Cum îl folosești
 - **Deschidere locală:** dublu-click pe `index.html` (se deschide în browser).
-- **Publicare:** urcă doar `index.html` pe orice hosting static (cPanel, Netlify, GitHub
-  Pages, Vercel static, un simplu server web). După publicare fă hard refresh (Ctrl+F5).
+- **Publicare:** urcă `index.html` și `og-image.png` pe orice hosting static (cPanel, Netlify,
+  GitHub Pages, Cloudflare Pages, un simplu server web). Pagina funcționează și fără `og-image.png`,
+  dar atunci linkul distribuit nu are imagine de previzualizare. După publicare fă hard refresh (Ctrl+F5).
+- **Site live:** https://alexeicrr.github.io/next-step/ (GitHub Pages, repo `AlexeiCrr/next-step`).
+  Actualizare: build, apoi `git add -A`, `git commit`, `git push` din folderul `export`.
 
 ## Ce funcționează
 - Navbar sticky (alb, logo negru) cu derulare pe ancore și stare activă la scroll
@@ -48,5 +51,21 @@ Unde găsești ce:
   `mail.google.com`, `instagram.com`, `facebook.com`, `t.me`, `tiktok.com`).
 - Pentru o imagine nouă: pune fișierul în `src/images/`, folosește `{{img:nume.webp}}` în sursă și
   rulează build-ul.
+
+## Imaginea de previzualizare (link share)
+`og-image.png` (1200 × 630) apare când linkul e trimis pe Facebook, Instagram, Telegram,
+Viber, WhatsApp etc. Linkurile din `<head>` (`og:image`, `og:url`) sunt adrese absolute către
+site-ul live: **dacă site-ul trece pe un domeniu propriu, actualizează-le.** Previzualizarea e
+mereu în română, pentru că rețelele sociale nu rulează JavaScript-ul de limbă.
+
+Sursa imaginii este `src/og/og-image.html`. Pentru a o regenera după o modificare, rulează în PowerShell, din folderul `export`
+(Chrome cere căi absolute, de aceea `$PWD`):
+
+```powershell
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=8000 "--screenshot=$PWD\og-image.png" "$PWD\src\og\og-image.html"
+```
+
+Facebook și Telegram țin previzualizarea în cache: după o schimbare, folosește
+https://developers.facebook.com/tools/debug/ (Scrape Again) și @WebpageBot în Telegram.
 
 Nu edita direct `index.html`, pentru că e generat și va fi suprascris la următorul build.

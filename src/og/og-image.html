@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800;900&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{font-family:"Inter",sans-serif;background:linear-gradient(to bottom,#f6f6f7,#fff);color:#111;position:relative;-webkit-font-smoothing:antialiased}
+.speed{position:absolute;right:300px;top:-20px;width:300px;height:680px}
+.left{position:absolute;left:72px;top:64px;width:620px;height:502px;display:flex;flex-direction:column}
+.logo{display:flex;align-items:center;gap:14px}
+.badge{width:56px;height:56px;border-radius:15px;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px -10px rgba(17,17,17,.25)}
+.badge img{width:56px;height:56px;object-fit:contain;transform:scale(1.35)}
+.word{font-size:26px;font-weight:800;text-transform:uppercase;letter-spacing:-.02em}
+h1{margin-top:auto;font-size:74px;line-height:1.02;font-weight:900;letter-spacing:-.035em}
+h1 .a{color:#ff3b16;white-space:nowrap}
+p{margin-top:24px;font-size:26px;line-height:1.35;color:#4b5563;font-weight:500;max-width:560px}
+.tags{margin-top:auto;display:flex;gap:10px}
+.tags span{font-size:18px;font-weight:700;padding:10px 18px;border-radius:999px;background:#fff;border:1.5px solid #ececee}
+.tags span.on{background:#ff3b16;border-color:#ff3b16;color:#fff}
+.photo{position:absolute;right:64px;top:48px;width:400px;height:534px}
+.glow{position:absolute;left:-22px;right:22px;top:26px;bottom:-22px;border-radius:34px;background:linear-gradient(to top right,#ffe1d6,#fff2ee)}
+.card{position:absolute;inset:0;border-radius:30px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(17,17,17,.35)}
+.card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.name{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #ececee;border-radius:16px;padding:12px 20px;box-shadow:0 10px 30px -12px rgba(17,17,17,.2);white-space:nowrap}
+.name i{width:10px;height:10px;border-radius:99px;background:#ff3b16}
+.name b{display:block;font-size:19px;font-weight:800;line-height:1.2}
+.name small{display:block;font-size:14px;font-weight:600;color:#ff3b16}
+</style></head><body>
+<svg class="speed" viewBox="0 0 200 400" preserveAspectRatio="none"><g stroke-width="2">
+<line x1="60" y1="-10" x2="-20" y2="410" stroke="#ff3b16" opacity=".5"/><line x1="90" y1="-10" x2="10" y2="410" stroke="#ff3b16" opacity=".4"/>
+<line x1="120" y1="-10" x2="40" y2="410" stroke="#ff3b16" opacity=".3"/><line x1="150" y1="-10" x2="70" y2="410" stroke="#1c1c1c" opacity=".2"/>
+<line x1="180" y1="-10" x2="100" y2="410" stroke="#1c1c1c" opacity=".16"/></g></svg>
+<div class="left">
+  <div class="logo"><span class="badge"><img src="../images/logo-black.png"></span><span class="word">Next Step</span></div>
+  <h1>Take Your<br><span class="a">NEXT STEP</span><br>Towards Victory</h1>
+  <p>Antrenamente personalizate de alergare, hibrid și forță.</p>
+  <div class="tags"><span class="on">Alergare</span><span>Hibrid</span><span>Forță</span><span>Fitness</span></div>
+</div>
+<div class="photo"><div class="glow"></div><div class="card"><img src="../images/hero.webp"></div>
+<div class="name"><i></i><span><b>Comerzan Cristian</b><small>Fondator Next Step</small></span></div></div>
+</body></html>
