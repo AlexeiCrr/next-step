@@ -11,7 +11,8 @@ fonturile sistemului dacă ești offline).
 - **Publicare:** urcă `index.html` și `og-image.png` pe orice hosting static (cPanel, Netlify,
   GitHub Pages, Cloudflare Pages, un simplu server web). Pagina funcționează și fără `og-image.png`,
   dar atunci linkul distribuit nu are imagine de previzualizare. După publicare fă hard refresh (Ctrl+F5).
-- **Site live:** https://alexeicrr.github.io/next-step/ (GitHub Pages, repo `AlexeiCrr/next-step`).
+- **Site live:** https://nextstep.md/ (GitHub Pages, repo `AlexeiCrr/next-step`; DNS la Cloudflare,
+  domeniul înregistrat la nic.md). Fișierul `CNAME` leagă domeniul de GitHub Pages: nu-l șterge.
   Actualizare: build, apoi `git add -A`, `git commit`, `git push` din folderul `export`.
 
 ## Ce funcționează
